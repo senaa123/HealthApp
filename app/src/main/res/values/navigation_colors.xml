@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation Bar Colors -->
+    <color name="nav_background">#FFFFFF</color>
+    <color name="nav_selected">#000000</color>
+    <color name="nav_unselected">#64748B</color>
+</resources>

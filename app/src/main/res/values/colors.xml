@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- 60:30:10 Color Pattern -->
+    <!-- 60% - Dominant Color (Backgrounds, Cards, Main Elements) -->
+    <color name="primary_60_dark">#E2E8F0</color>  <!-- Slightly darker for cards -->
+    
+    <!-- 10% - Accent Color (Buttons, Highlights, CTAs) -->
+    <color name="accent_10">#0EA5E9</color>  <!-- Vibrant sky blue -->
+    <color name="accent_10_light">#38BDF8</color>  <!-- Light blue for highlights -->
+    
+    <!-- Background Gradients -->
+    <color name="gradient_start">#F8FAFC</color>
+    <color name="gradient_end">#E2E8F0</color>
+    
+    <!-- Card and Surface Colors -->
+    <color name="card_background">#FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>  <!-- Almost black -->
+    <color name="text_secondary">#64748B</color>  <!-- Medium gray -->
+    <color name="text_hint">#94A3B8</color>  <!-- Light gray -->
+    
+    <!-- Interactive Elements -->
+    <color name="button_primary">#000000</color>
+    
+    <!-- Switch Colors -->
+    <color name="switch_thumb_color">#FFFFFF</color>
+    <color name="switch_track_color">#CBD5E1</color>
+    
+    <!-- Legacy colors for compatibility -->
+    <color name="colorPrimary">#0EA5E9</color>
+</resources>

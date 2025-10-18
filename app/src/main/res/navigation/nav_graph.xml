@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_dashboard">
+
+    <fragment
+        android:id="@+id/nav_dashboard"
+        android:name="com.example.health.ui.fragment.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/nav_habits"
+        android:name="com.example.health.ui.fragment.HabitsFragment"
+        android:label="Habits"
+        tools:layout="@layout/fragment_habits">
+        <action
+            android:id="@+id/action_nav_habits_to_hydrationFragment"
+            app:destination="@id/hydrationFragment" />
+        <action
+            android:id="@+id/action_nav_habits_to_stepsFragment"
+            app:destination="@id/stepsFragment" />
+        <action
+            android:id="@+id/action_nav_habits_to_exerciseFragment"
+            app:destination="@id/exerciseFragment" />
+        <action
+            android:id="@+id/action_nav_habits_to_sleepFragment"
+            app:destination="@id/sleepFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_mood_journal"
+        android:name="com.example.health.ui.fragment.MoodJournalFragment"
+        android:label="Mood Journal"
+        tools:layout="@layout/fragment_mood_journal" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.example.health.ui.fragment.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/hydrationFragment"
+        android:name="com.example.health.ui.fragment.HydrationFragment"
+        android:label="Hydration"
+        tools:layout="@layout/fragment_hydration" />
+
+    <fragment
+        android:id="@+id/stepsFragment"
+        android:name="com.example.health.ui.fragment.StepsFragment"
+        android:label="Steps"
+        tools:layout="@layout/fragment_steps" />
+
+    <fragment
+        android:id="@+id/exerciseFragment"
+        android:name="com.example.health.ui.fragment.ExerciseFragment"
+        android:label="Exercise"
+        tools:layout="@layout/fragment_exercise" />
+
+      <fragment
+          android:id="@+id/sleepFragment"
+          android:name="com.example.health.ui.fragment.SleepFragment"
+          android:label="Sleep"
+          tools:layout="@layout/fragment_sleep" />
+
+      <fragment
+          android:id="@+id/customHabitDetailFragment"
+          android:name="com.example.health.ui.fragment.CustomHabitDetailFragment"
+          android:label="Custom Habit"
+          tools:layout="@layout/fragment_custom_habit_detail" />
+
+  </navigation>
+
